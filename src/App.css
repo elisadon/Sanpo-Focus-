@@ -1,0 +1,143 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Overpass Mono Bold', monospace;
+  background-color: none;
+  font-weight: 550;
+}
+
+.home-container {
+  width: 400px;
+  height: 430px;
+  background-image: url('./assets/background-yellow.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: absolute;
+}
+
+.background-green {
+  background-image: url('./assets/background-green.png');
+}
+
+.close-button {
+  position: absolute;
+  top: 15px;
+  right: 24px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  z-index: 3;
+}
+
+.close-button img {
+  width: 30px;
+  height: 30px;
+  display: block;
+}
+
+/* This is ONLY the content area inside the frame */
+.panel {
+  width: 300px;
+  height: 300px;
+  margin-top: 34px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 18px;
+}
+
+.main-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  margin-top: 25px;
+  margin-left: 90px;
+}
+
+.image-button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-button img {
+  width: 97px; 
+  display: block;
+}
+
+.encouragement-text {
+  margin: 0 0 14px 0;
+  color: #3e3e3e;
+  font-size: 24px;
+  line-height: 1.1;
+  text-align: center;
+  margin-left: 97px;
+  font-family: 'Overpass Mono Bold', monospace;
+  margin-top: 20px;
+}
+
+.gif-wrapper {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gif-image {
+  max-width: 150px;
+  max-height: 150px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin-bottom: 1px;
+  margin-left: 97px;
+}
+
+.bottom-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.timer-text {
+  margin: 0;
+  color: #3e3e3e;
+  font-size: 54px;
+  line-height: 1;
+  font-weight: 700;
+  margin-left: 120px;
+}
+
+.gif-default {
+  transform: translateY(-12px);
+}
+
+.play-button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.play-button img {
+  width: 34px;
+  height: 34px;
+  display: block;
+}
